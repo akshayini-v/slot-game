@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69280255cbc53d24788b9d5867c2e445, type: 3}
+  m_Name: Seven
+  m_EditorClassIdentifier: Assembly-CSharp::SlotGame.SymbolData
+  displayName: SEVEN
+  sprite: {fileID: 21300000, guid: bb8fcdeb2f93a214bb123aad04395a20, type: 3}
+  weight: 10
+  payoutMultiplier: 25
+  isWild: 0

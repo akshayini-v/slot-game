@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69280255cbc53d24788b9d5867c2e445, type: 3}
+  m_Name: Bar
+  m_EditorClassIdentifier: Assembly-CSharp::SlotGame.SymbolData
+  displayName: BAR
+  sprite: {fileID: 21300000, guid: d7c6851120dfef34c9b2d524dec815b1, type: 3}
+  weight: 20
+  payoutMultiplier: 10
+  isWild: 0
