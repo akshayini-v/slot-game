@@ -1,0 +1,22 @@
+# Files that Unity makes again by itself
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Code editor files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Note: Build/WebGL is NOT ignored, because the assignment asks for the build in the repository.
