@@ -19,7 +19,7 @@ namespace SlotGame.EditorTools
 
             AssetFactory.CreateFolders();
             AssetFactory.ImportSprites();
-            SceneBuilder.Build(AssetFactory.CreateConfig(), AssetFactory.CreateSymbolAnimator());
+            SceneBuilder.Build();
 
             PlayerSettings.productName = "Jackpot Slot Game";
             PlayerSettings.defaultWebScreenWidth = 1280;

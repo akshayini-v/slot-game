@@ -29,11 +29,15 @@ namespace SlotGame.EditorTools
 
         private static readonly Color Gold = new Color(1f, 0.78f, 0.36f);
 
-        public static void Build(GameConfig config, AnimatorController symbolAnimator)
+        public static void Build()
         {
-            GameObject reelPrefab = CreateReelPrefab(CreateSymbolPrefab(config, symbolAnimator));
-
+            // The new scene must come first. Opening a scene removes unused assets from memory,
+            // so assets that were loaded before it would become empty links in the scene.
             Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+
+            GameConfig config = AssetFactory.CreateConfig();
+            GameObject reelPrefab = CreateReelPrefab(CreateSymbolPrefab(config, AssetFactory.CreateSymbolAnimator()));
+
             CreateCamera();
             CreateEventSystem();
 

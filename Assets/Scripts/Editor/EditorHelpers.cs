@@ -39,6 +39,11 @@ namespace SlotGame.EditorTools
 
         public static void SetReference(Object target, string field, Object value)
         {
+            if (value == null)
+            {
+                throw new System.ArgumentException("Slot Game setup: nothing to put in the field: " + field);
+            }
+
             var serialized = new SerializedObject(target);
             FindField(serialized, field).objectReferenceValue = value;
             serialized.ApplyModifiedPropertiesWithoutUndo();
@@ -46,6 +51,14 @@ namespace SlotGame.EditorTools
 
         public static void SetReferences(Object target, string field, Object[] values)
         {
+            foreach (Object value in values)
+            {
+                if (value == null)
+                {
+                    throw new System.ArgumentException("Slot Game setup: nothing to put in the field: " + field);
+                }
+            }
+
             var serialized = new SerializedObject(target);
             SerializedProperty array = FindField(serialized, field);
             array.arraySize = values.Length;
